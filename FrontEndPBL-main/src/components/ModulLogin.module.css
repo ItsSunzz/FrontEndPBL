@@ -1,0 +1,269 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modalCard {
+  position: relative;
+  display: flex;
+  width: 100%;
+  max-width: 1024px;
+  height: 512px;
+  background: url('../assets/bg-login.jpg') center/cover no-repeat;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.closeBtn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  z-index: 10;
+  opacity: 0.7;
+}
+
+.closeBtn:hover {
+  opacity: 1;
+}
+
+.leftPanel {
+  flex: 1.2;
+  position: relative;
+  background: linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.45));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 40px;
+  color: white;
+}
+
+.brandHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brandLogo {
+  width: 45px;
+  height: auto;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+}
+
+.brandTitle {
+  font-weight: 700;
+  font-size: 1rem;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.brandSubtitle {
+  font-size: 0.7rem;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.brandContent {
+  margin-top: auto;
+}
+
+.mainTitle {
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.1;
+  letter-spacing: 1px;
+}
+
+.highlightText {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 5px 0 0 0;
+  letter-spacing: 0.5px;
+}
+
+/* PANEL KANAN (Form area) */
+.rightPanel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background-color: rgba(1, 57, 43, 0.75);
+  backdrop-filter: blur(10px);
+}
+
+.loginCard {
+  background-color: white;
+  width: 100%;
+  max-width: 380px;
+  padding: 35px 30px;
+  border-radius: 24px;
+  /* Membuat sudut membulat lebar seperti di gambar */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.formHeader {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.formTitle {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #1a2530;
+  margin: 0 0 5px 0;
+  letter-spacing: 0.5px;
+}
+
+.formSubtitle {
+  font-size: 0.85rem;
+  color: #6c757d;
+  margin: 0;
+}
+
+/* FORM FIELDS */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #555;
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 30px;
+  /* Input lonjong sesuai gambar */
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input:focus {
+  border-color: #01392b;
+}
+
+.passwordToggle {
+  position: absolute;
+  right: 15px;
+  background: none;
+  border: none;
+  color: #a0aec0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.linksRow {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: -5px;
+}
+
+
+
+.submitBtn {
+  background-color: #015c45;
+  /* Warna hijau tombol login */
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 30px;
+  /* Tombol lonjong penuh */
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  margin-top: 10px;
+  transition: background-color 0.2s;
+}
+
+.submitBtn:hover {
+  background-color: #01392b;
+}
+
+.errorText {
+  color: #e53e3e;
+  font-size: 0.8rem;
+  margin: 0;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .modalCard {
+    flex-direction: column;
+    height: auto;
+    max-height: 92vh;
+    overflow-y: auto;
+    max-width: 420px;
+    border-radius: 16px;
+  }
+
+  .leftPanel {
+    padding: 24px;
+    gap: 16px;
+    flex: none;
+  }
+
+  .brandHeader {
+    gap: 8px;
+  }
+
+  .brandLogo {
+    width: 35px;
+  }
+
+  .mainTitle {
+    font-size: 1.8rem;
+  }
+
+  .highlightText {
+    font-size: 0.95rem;
+  }
+
+  .rightPanel {
+    padding: 24px;
+    flex: none;
+  }
+
+  .loginCard {
+    padding: 24px 20px;
+    border-radius: 16px;
+  }
+}
